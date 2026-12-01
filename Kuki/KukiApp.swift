@@ -275,7 +275,7 @@ struct KukiCommands: Commands {
             Group {
                 Button("Export CSV…") { requestExport(.csv) }
                     .keyboardShortcut("e", modifiers: [.command, .shift])
-                Button(String(localized: "Export for AI…", comment: "Mac File menu command: export a Markdown summary made to paste into an AI chat (Claude, ChatGPT).")) { requestExport(.markdown) }
+                Button(String(localized: "Export for AI…", comment: "Mac File menu command: export a Markdown summary made to paste into an AI chat assistant.")) { requestExport(.markdown) }
                     .keyboardShortcut("e", modifiers: [.command, .shift, .option])
             }
             .disabled(!nav.introductionDone)

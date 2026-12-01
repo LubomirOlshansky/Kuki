@@ -36,7 +36,7 @@ Kūki reads an air-quality sensor from **Apple Home** and shows the one thing th
 | **Station Mode** | A dim, always-awake screen for a device left on a charger. It keeps Kūki in front, so it keeps recording. |
 | **Widgets & Live Activity** | Home Screen, Lock Screen, Dynamic Island and StandBy. They fade honestly when the reading is old. |
 | **Mac** | Runs from the **menu bar** and keeps recording 24/7, window open or not. Show CO₂, temperature, humidity or PM2.5 next to the clock; *Move Sensor To*, Station Mode, Settings, *Open at Login*. |
-| **Export** | CSV for spreadsheets, or a Markdown brief made to paste into **Claude or ChatGPT**: context, a summary per place, and the data averaged to fit a chat. |
+| **Export** | CSV for spreadsheets, or a Markdown brief made to paste into **your AI assistant**: context, a summary per place, and the data averaged to fit a chat. |
 | **iCloud (optional)** | Through your private iCloud: each device's history, your places and which room the sensor is in sync between your devices, and the latest reading reaches your other devices' widgets, Lock Screen and alerts. |
 
 <p align="center">

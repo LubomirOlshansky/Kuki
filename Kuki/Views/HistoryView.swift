@@ -40,7 +40,7 @@ struct HistoryView: View {
                 Label("Spreadsheet (CSV)", systemImage: "tablecells")
             }
             ShareLink(item: file(.markdown), preview: SharePreview("Kūki air log (Markdown)")) {
-                Label("For Claude or ChatGPT", systemImage: "doc.text")
+                Label("For your AI assistant", systemImage: "doc.text")
             }
         } label: {
             Image(systemName: "square.and.arrow.up")

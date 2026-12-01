@@ -4,7 +4,7 @@ import SwiftData
 import UniformTypeIdentifiers
 
 /// Turns the log into files you can hand to a spreadsheet (CSV) or to an AI
-/// assistant like Claude or ChatGPT (Markdown with context + a compact table).
+/// chat assistant (Markdown with context + a compact table).
 enum ExportRange: String, CaseIterable, Identifiable, Sendable {
     case day, week, month, all
     var id: String { rawValue }
@@ -185,7 +185,7 @@ enum Exporter {
             .components(separatedBy: .newlines).joined(separator: " ")
     }
 
-    // MARK: Markdown — made to be pasted into Claude / ChatGPT
+    // MARK: Markdown — made to be pasted into an AI chat assistant
     //
     // The prose (title, headings, the brief and the context notes) is in the
     // app's language: the user reads what they paste, and the assistant reads

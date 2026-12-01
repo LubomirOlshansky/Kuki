@@ -86,7 +86,7 @@ Nothing else is collected (no contact info, no health data, no sensor readings, 
 > • Move the sensor between rooms and compare them: history per place, averages, peaks, time over your limit.
 > • A soft wind-chime when it's time to open a window: while Kūki is open, and usually also while it is closed when a Mac or Station device is recording.
 > • Widgets, Lock Screen and Live Activity show the latest reading; they stay current while a Mac or Station device records.
-> • Export to CSV, or an AI-ready summary for Claude or ChatGPT.
+> • Export to CSV, or an AI-ready summary for your AI assistant.
 >
 > No account, no ads, no tracking: your readings stay on your devices and in your own iCloud. Usage statistics, linked only to a random device identifier, help improve Kūki; turn them off in Settings.
 
@@ -115,6 +115,10 @@ To use demo data in the simulator, launch with: `xcrun simctl launch <device> co
 Reviewers won't own an air sensor. Paste this into **App Review Information › Notes**:
 
 > Kūki reads air-quality sensors (e.g. IKEA ALPSTUGA) through HomeKit. No sensor needed: tap Skip, then Try the demo — or on 'How Kūki hears the air' choose 'No sensor yet? Try the demo'. Alternatively, open **Settings** (iPhone: Settings tab; Mac: Kūki › Settings… or ⌘,) and turn on **Demo sensor**. Optional: tap **Add 3 days of demo history** to see History and Export. HomeKit access is used only to read sensor values; nothing is controlled or sent anywhere. The optional airing reminder is a local notification at times the user picks; notification permission is asked only when it (or the CO₂ notification) is switched on. With iCloud Sync on, the user's recorded history, place list and latest reading sync between their own devices through their private iCloud database. Station Mode disables the idle timer only while it is shown. On the Mac, Kūki is a menu bar app that keeps a transparent 1-pt window so it stays active and HomeKit keeps delivering readings for continuous logging.
+
+**China (Guideline 5, deep synthesis rules):** Kūki has no AI or chat features and makes no AI calls; its Markdown export is a plain file the user can paste into any assistant. Keep store text, screenshots and in-app labels free of AI product names (ChatGPT, GPT, OpenAI, Claude); say "your AI assistant". Mac 1.0.1 (3) was rejected for naming them. Add to the notes when resubmitting:
+
+> Following the Guideline 5 rejection, all references to ChatGPT, GPT, OpenAI and other third-party AI services have been removed from the app's metadata (name, subtitle, promotional text, description, keywords, screenshots) and from the app itself. Kūki does not include, connect to or call any generative AI or deep-synthesis service. Its export feature only creates a local Markdown or CSV file of the user's own sensor readings, which the user may share however they like.
 
 Sign-in required: **No**. Contact: your name, phone and email.
 

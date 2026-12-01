@@ -2,7 +2,7 @@ import SwiftData
 import SwiftUI
 import UIKit
 
-/// 書き出し — hand the log to a spreadsheet, or to Claude / ChatGPT.
+/// 書き出し — hand the log to a spreadsheet, or to an AI assistant.
 struct ExportView: View {
     @Environment(Recorder.self) private var recorder
     @Environment(\.modelContext) private var context
@@ -25,7 +25,7 @@ struct ExportView: View {
                 ExportCount(range: range, filter: recorder.sensorFilter, refresh: recorder.lastRecordedAt)
 
                 block(
-                    title: "For Claude or ChatGPT",
+                    title: "For your AI assistant",
                     text: "A Markdown file with a short brief, a summary per place and the data averaged so it fits in a chat. Attach the file, or copy it and paste it into the conversation."
                 ) {
                     // Side by side, or stacked when the text is too large for that.

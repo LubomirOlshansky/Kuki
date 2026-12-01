@@ -9145,7 +9145,7 @@
       }
     },
     "A Markdown file with a short brief, a summary per place and the data averaged so it fits in a chat. Attach the file, or copy it and paste it into the conversation." : {
-      "comment" : "Export screen: description of the export made for an AI chat assistant (Claude, ChatGPT)",
+      "comment" : "Export screen: description of the export made for an AI chat assistant",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -21556,7 +21556,7 @@
       }
     },
     "Export for AI…" : {
-      "comment" : "Mac File menu command: export a Markdown summary made to paste into an AI chat (Claude, ChatGPT).",
+      "comment" : "Mac File menu command: export a Markdown summary made to paste into an AI chat assistant.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -22811,127 +22811,127 @@
         }
       }
     },
-    "For Claude or ChatGPT" : {
+    "For your AI assistant" : {
       "comment" : "Export screen and History share menu: title of the Markdown export made for an AI chat assistant",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لـ Claude أو ChatGPT"
+            "value" : "لمساعد الذكاء الاصطناعي"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Für Claude oder ChatGPT"
+            "value" : "Für KI-Assistenten"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para Claude o ChatGPT"
+            "value" : "Para asistentes de IA"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour Claude ou ChatGPT"
+            "value" : "Pour un assistant IA"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Claude या ChatGPT के लिए"
+            "value" : "AI असिस्टेंट के लिए"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk Claude atau ChatGPT"
+            "value" : "Untuk asisten AI"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per Claude o ChatGPT"
+            "value" : "Per assistenti IA"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ClaudeやChatGPT向け"
+            "value" : "AIアシスタント向け"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Claude 또는 ChatGPT용"
+            "value" : "AI 어시스턴트용"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voor Claude of ChatGPT"
+            "value" : "Voor een AI-assistent"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dla Claude lub ChatGPT"
+            "value" : "Dla asystenta AI"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para Claude ou ChatGPT"
+            "value" : "Para assistentes de IA"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Для Claude или ChatGPT"
+            "value" : "Для ИИ-ассистента"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "För Claude eller ChatGPT"
+            "value" : "För AI-assistenter"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สำหรับ Claude หรือ ChatGPT"
+            "value" : "สำหรับผู้ช่วย AI"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Claude veya ChatGPT için"
+            "value" : "Yapay zekâ asistanı için"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Для Claude чи ChatGPT"
+            "value" : "Для ШІ-асистента"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cho Claude hoặc ChatGPT"
+            "value" : "Cho trợ lý AI"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用于 Claude 或 ChatGPT"
+            "value" : "用于 AI 助手"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用於 Claude 或 ChatGPT"
+            "value" : "用於 AI 助理"
           }
         }
       }
